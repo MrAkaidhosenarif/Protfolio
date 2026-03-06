@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arif | Frontend Developer</title>
+        <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="navbar">
+
+    <a href="#hero" class="logo">
+        <img src="images/logo.png" alt="Arif Logo">
+    </a>
+
+    <nav>
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- Hero Section Option 1 (Side-by-Side) -->
+<section class="hero" id="hero">
+  <div class="hero-content">
+    <div class="hero-text">
+        <h1>Hi, I'm Arif</h1>
+        <p>Frontend Developer | HTML, CSS, Flexbox, Grid, Responsive Design</p>
+        <button onclick="document.getElementById('projects').scrollIntoView({behavior:'smooth'})">View Projects</button>
+    </div>
+    <div class="hero-image">
+        <img src="images/arif.png" alt="Arif Profile">
+    </div>
+  </div>
+</section>
+
+
+<!-- About Section -->
+<section class="about" id="about">
+    <h2>About Me</h2>
+    <p>
+        I'm a frontend developer who builds modern and responsive websites. 
+        I love designing clean UI using HTML, CSS, Flexbox, and Grid.
+    </p>
+</section>
+
+<!-- Skills Section -->
+<section class="skills" id="skills">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">Flexbox</div>
+        <div class="skill">Grid</div>
+        <div class="skill">Responsive Design</div>
+        <div class="skill">Git / GitHub</div>
+    </div>
+</section>
+
+<!-- Projects Section -->
+<section class="projects" id="projects">
+    <h2>My Projects</h2>
+    <div class="project-grid">
+
+        <div class="card">
+            <img src="images/todo.png" alt="To-Do App">
+            <h3>To-Do App</h3>
+            <p>Task management app with add, delete & complete features.</p>
+            <div class="buttons">
+                <a href="http://127.0.0.1:5501/index.html" target="_blank">Live Demo</a>
+                <a href="https://github.com/MrAkaidhosenarif/ToDo_List.git" target="_blank">GitHub</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="images/Login.png" alt="Notes App">
+            <h3>Login Page</h3>
+            <p>Responsive app to write, delete, and save notes.</p>
+            <div class="buttons">
+                <a href="http://127.0.0.1:5501/login_page.html" target="_blank">Live Demo</a>
+                <a href="https://github.com/gisrunha/Instabook.git" target="_blank">GitHub</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="images/landing.png" alt="Landing Page">
+            <h3>Landing Page</h3>
+            <p>Responsive landing page for product or service.</p>
+            <div class="buttons">
+                <a href="http://127.0.0.1:5501/home_page.html" target="_blank">Live Demo</a>
+                <a href="https://github.com/gisrunha/Instabook.git" target="_blank">GitHub</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: mdakaidhosenarif@gmail.com</p>
+    <p>GitHub: <a href="https://github.com/MrAkaidhosenarif" target="_blank">github.com/MrAkaidhosenarif</a></p>
+    <p>LinkedIn: <a href="#" target="_blank">linkedin.com/in/username</a></p>
+</section>
+
+</body>
+</html>
